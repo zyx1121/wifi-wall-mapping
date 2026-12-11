@@ -4,6 +4,10 @@
 
 <p><strong>Simulation of how accurately one Wi-Fi AP finds room walls from CSI multipath.</strong></p>
 
+[![License](https://img.shields.io/github/license/zyx1121/wifi-wall-mapping?style=flat-square)](LICENSE)
+
+**English** | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
+
 </div>
 
 ![Wall detection rate against bandwidth, for 2, 4 and 8 AP antennas and 5 estimators](results/stage2/detect_vs_bw.png)
@@ -216,8 +220,8 @@ Facts for coding agents and LLM tools. The rules for changing the code are in [A
 - **Verify**: `uv run pytest -q`
 - **Config**: none
 - **Secrets**: none
-- **Data**: stage 11 reads Swiss Dwellings v3.0.0 (CC BY 4.0, Zenodo 7788422), which you download yourself.
 - **Limits**: 2D only, rectangular rooms in stages 1 to 4. The Swiss Dwellings plans have no wall materials, so stage 11 assigns them by rule. No ray tracing or diffuse scattering yet. No hardware measurements yet.
+- **Data**: stage 11 reads Swiss Dwellings v3.0.0 (CC BY 4.0, Zenodo 7788422), which you download yourself.
 
 ## Development
 
@@ -228,3 +232,7 @@ uv run pytest -q
 ```
 
 CI runs the alint grep rules on pull requests.
+
+## License
+
+[MIT](LICENSE). The Swiss Dwellings data that stage 11 reads stays under CC BY 4.0.
